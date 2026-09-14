@@ -5,7 +5,7 @@
 **Desarrollador full-stack.** Construyo productos web completos y los dejo funcionando en producción: la web, la API que hay detrás y las automatizaciones con n8n e IA que ahorran trabajo a quien lo gestiona.
 
 🌐 **Portafolio:** https://rolando-fonseca.github.io  
-✉️ **Contacto:** rolando.fonseto@gmail.com
+✉️ **Contacto:** rolando.fonseto+portafolio@gmail.com
 
 ## Proyectos en producción
 
